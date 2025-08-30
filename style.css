@@ -1,0 +1,189 @@
+body {
+
+  font-family: 'Segoe UI', Roboto, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #f4f6f8;
+
+  color: #2c2c2c;
+
+  line-height: 1.8;
+
+  scroll-behavior: smooth;
+
+}
+
+header {
+
+  background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+
+  color: white;
+
+  text-align: center;
+
+  padding: 3rem 1rem;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+}
+
+header h1 {
+
+  margin: 0;
+
+  font-size: 2.8rem;
+
+  font-weight: 600;
+
+}
+
+header p {
+
+  font-size: 1.15rem;
+
+  opacity: 0.85;
+
+  margin-top: 0.5rem;
+
+}
+
+main {
+
+  max-width: 950px;
+
+  margin: auto;
+
+  padding: 2rem;
+
+}
+
+article {
+
+  background: white;
+
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+
+  margin-bottom: 2.5rem;
+
+  transition: all 0.3s ease;
+
+}
+
+article:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+
+}
+
+article h2 {
+
+  margin-top: 0;
+
+  color: #c0392b;
+
+  font-size: 2rem;
+
+  border-left: 6px solid #c0392b;
+
+  padding-left: 14px;
+
+  font-weight: 600;
+
+}
+
+article h3 {
+
+  margin-top: 1.5rem;
+
+  font-size: 1.35rem;
+
+  color: #444;
+
+}
+
+article h4 {
+
+  margin-top: 1.2rem;
+
+  font-size: 1.15rem;
+
+  color: #555;
+
+  font-weight: 600;
+
+}
+
+article img {
+
+  max-width: 100%;
+
+  border-radius: 14px;
+
+  margin: 20px 0;
+
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  margin-top: 15px;
+
+  padding: 10px 22px;
+
+  background: linear-gradient(135deg, #c0392b, #a93226);
+
+  color: white;
+
+  border: none;
+
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  font-size: 0.95rem;
+
+  font-weight: 500;
+
+}
+
+.btn:hover {
+
+  background: linear-gradient(135deg, #a93226, #922b21);
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 1.5rem;
+
+  background: #1f1f1f;
+
+  color: white;
+
+  margin-top: 2rem;
+
+  font-size: 0.9rem;
+
+  letter-spacing: 0.5px;
+
+}
